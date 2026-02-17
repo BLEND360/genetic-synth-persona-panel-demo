@@ -1,0 +1,55 @@
+/*
+ * @blend/cinematic-engine — CSS variable defaults & keyframe animations.
+ *
+ * Import this file in your app's CSS, or define the same variables yourself
+ * to customize the engine's appearance.
+ *
+ * Usage:
+ *   @import "@blend/cinematic-engine/theme/defaults.css";
+ *
+ * All variables can be overridden by redefining them after import.
+ */
+
+:root {
+	/* ── Brand colors ─────────────────────────────────────────────── */
+	--color-accent: #053057;
+	--color-border: #e5e7eb;
+
+	/* ── Node step colors ─────────────────────────────────────────── */
+	--color-node-setup: #314550;
+	--color-node-briefing: #053057;
+	--color-node-intelligence: #7c3aed;
+	--color-node-reasoning: #d97706;
+	--color-node-action: #059669;
+
+	/* ── Engine palette (used in gradients and themed elements) ───── */
+	--color-engine-neon: #00eded;
+	--color-engine-primary: #053057;
+	--color-engine-light: #a2f3f3;
+	--color-engine-cool-gray: #314550;
+	--color-engine-teal: #0d9488;
+	--color-engine-amber: #d97706;
+	--color-engine-coral: #e8614d;
+
+	/* ── Semantic aliases ─────────────────────────────────────────── */
+	--color-accent-light: #0a4a80;
+	--color-panel-bg: #f9fafb;
+	--color-code-bg: #f0fdfa;
+}
+
+/* ── Narrator bubble shimmer sweep (plays once per message) ───── */
+@keyframes narrator-shimmer {
+	from {
+		background-position: 150% 50%;
+	}
+	to {
+		background-position: -50% 50%;
+	}
+}
+
+/* ── Marching ants edge animation ──────────────────────────────── */
+@keyframes marchingAnts {
+	to {
+		stroke-dashoffset: -10;
+	}
+}

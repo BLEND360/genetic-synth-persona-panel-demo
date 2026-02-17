@@ -1,0 +1,20 @@
+{
+  "name": "@blend/cinematic-engine",
+  "version": "1.0.0",
+  "private": true,
+  "author": "Vincent Yan <vincent.yan@blend360.com>",
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "peerDependencies": {
+    "@xyflow/react": "^12.0.0",
+    "clsx": "^2.0.0",
+    "framer-motion": "^12.0.0",
+    "lucide-react": ">=0.400.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "recharts": "^3.0.0",
+    "tailwind-merge": "^3.0.0",
+    "zustand": "^5.0.0"
+  }
+}

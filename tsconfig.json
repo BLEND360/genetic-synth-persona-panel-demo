@@ -1,0 +1,17 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "types": ["vite/client"],
+
+    /* Path aliases */
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/*"],
+      "@blend/cinematic-engine": ["packages/engine/src/index.ts"],
+      "@blend/cinematic-engine/*": ["packages/engine/src/*"]
+    },
+
+    "noUncheckedSideEffectImports": true
+  },
+  "include": ["src", "packages/*/src"]
+}

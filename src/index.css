@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+@theme {
+	/* Engine brand primary */
+	--color-engine-neon: #00eded;
+	--color-engine-primary: #053057;
+	--color-engine-light: #a2f3f3;
+	--color-engine-cool-gray: #314550;
+
+	/* Extended palette */
+	--color-engine-teal: #0d9488;
+	--color-engine-amber: #d97706;
+	--color-engine-coral: #e8614d;
+
+	/* Semantic aliases */
+	--color-accent: #053057;
+	--color-accent-light: #0a4a80;
+	--color-panel-bg: #f9fafb;
+	--color-border: #e5e7eb;
+	--color-code-bg: #f0fdfa;
+
+	/* Node step colors */
+	--color-node-setup: #314550;
+	--color-node-briefing: #053057;
+	--color-node-intelligence: #7c3aed;
+	--color-node-reasoning: #d97706;
+	--color-node-action: #059669;
+}
+
+html,
+body,
+#app {
+	margin: 0;
+	padding: 0;
+	height: 100%;
+	width: 100%;
+	font-family: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+body {
+	background: var(--color-white);
+	color: var(--color-gray-900);
+}
+
+/* Smooth scrollbars */
+::-webkit-scrollbar {
+	width: 6px;
+	height: 6px;
+}
+
+::-webkit-scrollbar-track {
+	background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+	background: var(--color-gray-300);
+	border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+	background: var(--color-gray-400);
+}
+
+/* React Flow overrides */
+.react-flow .react-flow__node {
+	cursor: pointer;
+}
+
+/* Remove ReactFlow's default node wrapper border from group and annotation nodes.
+   These components render their own visual styling; the wrapper border (--xy-node-border-default:
+   1px solid #1a192b) would add an unwanted dark solid border around them. */
+.react-flow__node-group,
+.react-flow__node-annotation {
+	--xy-node-border: none;
+	--xy-node-border-radius: 0;
+}
+
+.react-flow__renderer {
+	background: var(--color-white);
+}
+
+/* Layout mode: transparent renderer so grid background shows through */
+.layout-mode .react-flow__renderer {
+	background: transparent;
+}
+
+/* Narrator bubble shimmer sweep (plays once per message) */
+@keyframes narrator-shimmer {
+	from {
+		background-position: 150% 50%;
+	}
+	to {
+		background-position: -50% 50%;
+	}
+}
+
+/* Marching ants edge animation */
+@keyframes marchingAnts {
+	to {
+		stroke-dashoffset: -10;
+	}
+}
+
+/* Focus ring for accessibility */
+:focus-visible {
+	outline: 2px solid var(--color-accent);
+	outline-offset: 2px;
+}
